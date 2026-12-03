@@ -194,8 +194,9 @@ section[aria-label="Practice"] > header { display: flex; align-items: center; ga
 section[aria-label="Practice"] > header progress { flex: 1; }
 section[aria-label="Practice"] > header small { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-article[data-question] { padding: var(--space-5); animation: rise var(--dur-med) var(--ease); }
-article[data-question] > small:first-child { display: block; margin-bottom: var(--space-2); font-weight: var(--weight-medium); }
+article[data-question] { display: grid; gap: var(--space-4); padding: var(--space-5); animation: rise var(--dur-med) var(--ease); }
+article[data-question] > * { margin: 0; }
+article[data-question] > small:first-child { display: block; margin-bottom: calc(-1 * var(--space-2)); font-weight: var(--weight-medium); }
 article[data-question] h2 { font-family: var(--font-body); font-weight: var(--weight-bold); font-size: var(--text-lg); line-height: 1.3; }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 
@@ -210,8 +211,8 @@ fieldset[data-choices] label {
 }
 fieldset[data-choices] input { width: 20px; height: 20px; accent-color: var(--color-primary); flex: none; margin: 0; }
 fieldset[data-choices] label:has(input:checked) { border-color: var(--color-primary); background: var(--color-primary-soft); }
-fieldset[data-choices] label[data-mark="correct"] { border-color: var(--color-correct); background: var(--color-correct-soft); }
-fieldset[data-choices] label[data-mark="wrong"] { border-color: var(--color-wrong); background: var(--color-wrong-soft); }
+fieldset[data-choices] label[data-mark="correct"]:is(*, :has(input:checked)) { border-color: var(--color-correct); background: var(--color-correct-soft); }
+fieldset[data-choices] label[data-mark="wrong"]:is(*, :has(input:checked)) { border-color: var(--color-wrong); background: var(--color-wrong-soft); }
 fieldset[data-choices][data-inline] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 /* Fill-in-the-blank sentence */
