@@ -1,0 +1,269 @@
+[
+  {
+    "title": "Básico 1: Saludos y presentaciones",
+    "description": "Greetings, introducing yourself and the most common everyday phrases.",
+    "level": "A1",
+    "tags": ["greetings", "basics"],
+    "questions": [
+      {
+        "type": "flashcard",
+        "front": "Hola",
+        "back": "Hello / Hi",
+        "note": "¡Hola! ¿Qué tal?"
+      },
+      {
+        "type": "flashcard",
+        "front": "Buenos días",
+        "back": "Good morning",
+        "note": "Used until about noon. After that: buenas tardes, then buenas noches."
+      },
+      {
+        "type": "flashcard",
+        "front": "Mucho gusto",
+        "back": "Nice to meet you",
+        "note": "—Me llamo Ana. —Mucho gusto, Ana."
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "It's 8 p.m. How do you greet someone?",
+        "choices": ["Buenas noches", "Buenos días", "Buenas tardes", "Adiós"],
+        "answer": "Buenas noches",
+        "explanation": "«Buenas noches» is used in the evening and at night, both as hello and goodbye."
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does «¿Cómo te llamas?» mean?",
+        "choices": ["What's your name?", "How are you?", "Where are you from?", "How old are you?"],
+        "answer": "What's your name?",
+        "explanation": "Literally «How do you call yourself?». Answer with «Me llamo…»."
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Complete the introduction.",
+        "sentence": "Hola, me ___ Carlos. Soy ___ México.",
+        "answers": ["llamo", "de"],
+        "hint": "«I call myself…» and «I'm from…»"
+      },
+      {
+        "type": "translate",
+        "direction": "en-es",
+        "prompt": "Thank you very much.",
+        "answers": ["Muchas gracias.", "Muchísimas gracias."]
+      },
+      {
+        "type": "translate",
+        "direction": "es-en",
+        "prompt": "¿Cómo estás?",
+        "answers": ["How are you?", "How are you doing?"]
+      },
+      {
+        "type": "true_false",
+        "statement": "«Adiós» means «hello».",
+        "answer": false,
+        "explanation": "«Adiós» means goodbye. «Hola» means hello."
+      },
+      {
+        "type": "true_false",
+        "statement": "Spanish questions start with an upside-down question mark: ¿",
+        "answer": true,
+        "explanation": "Questions are wrapped in ¿…? and exclamations in ¡…!"
+      },
+      {
+        "type": "matching",
+        "prompt": "Match the phrase to its meaning.",
+        "pairs": [
+          ["Por favor", "Please"],
+          ["De nada", "You're welcome"],
+          ["Hasta luego", "See you later"],
+          ["Lo siento", "I'm sorry"]
+        ]
+      },
+      {
+        "type": "word_order",
+        "prompt": "Nice to meet you, my name is Laura.",
+        "sentence": "Mucho gusto, me llamo Laura."
+      }
+    ]
+  },
+  {
+    "title": "Básico 2: El y la (género)",
+    "description": "Every Spanish noun is masculine or feminine. Practise el/la, un/una and plurals.",
+    "level": "A1",
+    "tags": ["grammar", "articles", "gender"],
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "Which article goes with «casa» (house)?",
+        "choices": ["la", "el", "los", "un"],
+        "answer": "la",
+        "explanation": "Most nouns ending in -a are feminine: la casa."
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which article goes with «libro» (book)?",
+        "choices": ["el", "la", "las", "una"],
+        "answer": "el",
+        "explanation": "Most nouns ending in -o are masculine: el libro."
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which one is correct?",
+        "choices": ["el día", "la día", "los día", "una día"],
+        "answer": "el día",
+        "explanation": "«Día» ends in -a but is masculine. A handful of common words break the rule: el día, el mapa, el problema."
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Write el or la.",
+        "sentence": "___ perro y ___ mesa.",
+        "answers": ["el", "la"],
+        "hint": "perro ends in -o, mesa ends in -a."
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Write un or una (a / an).",
+        "sentence": "Tengo ___ gato y ___ bicicleta.",
+        "answers": ["un", "una"],
+        "explanation": "un = masculine «a», una = feminine «a»."
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Make it plural.",
+        "sentence": "el libro → ___ libros",
+        "answers": ["los"],
+        "explanation": "el → los, la → las."
+      },
+      {
+        "type": "true_false",
+        "statement": "«La mano» (the hand) is correct, even though it ends in -o.",
+        "answer": true,
+        "explanation": "«Mano» is one of the few feminine nouns ending in -o."
+      },
+      {
+        "type": "true_false",
+        "statement": "The plural of «la flor» is «los flores».",
+        "answer": false,
+        "explanation": "Gender doesn't change in the plural: la flor → las flores."
+      },
+      {
+        "type": "matching",
+        "prompt": "Match each noun with its article.",
+        "pairs": [
+          ["___ niño", "el"],
+          ["___ niñas", "las"],
+          ["___ niña", "la"],
+          ["___ niños", "los"]
+        ]
+      },
+      {
+        "type": "translate",
+        "direction": "en-es",
+        "prompt": "the cats",
+        "answers": ["los gatos"]
+      },
+      {
+        "type": "flashcard",
+        "front": "el / la / los / las",
+        "back": "the (masc. / fem. / masc. plural / fem. plural)",
+        "note": "el chico, la chica, los chicos, las chicas"
+      },
+      {
+        "type": "word_order",
+        "prompt": "The house is big.",
+        "sentence": "La casa es grande."
+      }
+    ]
+  },
+  {
+    "title": "Básico 3: Números y colores",
+    "description": "Numbers 1–10 and basic colours, plus where adjectives go.",
+    "level": "A1",
+    "tags": ["vocab", "numbers", "colours"],
+    "questions": [
+      {
+        "type": "matching",
+        "prompt": "Match the numbers.",
+        "pairs": [
+          ["uno", "1"],
+          ["tres", "3"],
+          ["cinco", "5"],
+          ["siete", "7"],
+          ["diez", "10"]
+        ]
+      },
+      {
+        "type": "matching",
+        "prompt": "Match the colours.",
+        "pairs": [
+          ["rojo", "red"],
+          ["azul", "blue"],
+          ["verde", "green"],
+          ["amarillo", "yellow"],
+          ["negro", "black"]
+        ]
+      },
+      {
+        "type": "flashcard",
+        "front": "seis",
+        "back": "six"
+      },
+      {
+        "type": "flashcard",
+        "front": "blanco",
+        "back": "white",
+        "note": "la casa blanca"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "How do you say «eight»?",
+        "choices": ["ocho", "cuatro", "nueve", "dos"],
+        "answer": "ocho"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "«A red car» in Spanish is…",
+        "choices": ["un coche rojo", "un rojo coche", "una coche roja", "un coche roja"],
+        "answer": "un coche rojo",
+        "explanation": "Colours usually go after the noun and match its gender: un coche rojo, una casa roja."
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Write the number in Spanish.",
+        "sentence": "Tengo ___ (2) hermanos y ___ (4) gatos.",
+        "answers": ["dos", "cuatro"]
+      },
+      {
+        "type": "fill_blank",
+        "prompt": "Match the colour to the noun.",
+        "sentence": "la camisa ___ (white)",
+        "answers": ["blanca"],
+        "hint": "camisa is feminine, so blanco changes its ending.",
+        "explanation": "blanco → blanca for feminine nouns."
+      },
+      {
+        "type": "true_false",
+        "statement": "«Azul» changes to «azula» with feminine nouns.",
+        "answer": false,
+        "explanation": "Colours that don't end in -o stay the same: el coche azul, la casa azul."
+      },
+      {
+        "type": "translate",
+        "direction": "es-en",
+        "prompt": "nueve",
+        "answers": ["nine", "9"]
+      },
+      {
+        "type": "translate",
+        "direction": "en-es",
+        "prompt": "the green door",
+        "answers": ["la puerta verde"]
+      },
+      {
+        "type": "word_order",
+        "prompt": "I have three black cats.",
+        "sentence": "Tengo tres gatos negros.",
+        "alternatives": ["Yo tengo tres gatos negros."]
+      }
+    ]
+  }
+]
