@@ -43,7 +43,7 @@ export function buildSession(items, progress, { mode = "smart", size = 10, now =
       let picked = [...reviews, ...news];
       if (picked.length < size) picked.push(...seenDue.slice(reviews.length, reviews.length + size - picked.length));
       if (picked.length < size) {
-        // Nothing due: practise what's coming up soonest so the button never dead-ends.
+        // Nothing due: practice what's coming up soonest so the button never dead-ends.
         const later = items.filter((q) => !picked.includes(q)).sort((a, b) => (p(a)?.dueAt ?? 0) - (p(b)?.dueAt ?? 0));
         picked.push(...later.slice(0, size - picked.length));
       }

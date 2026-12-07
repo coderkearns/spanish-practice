@@ -17,7 +17,7 @@ export async function render(main, { repo, params, state, navigate, config }) {
 
   if (!queue.length) {
     mount(main,
-      h("h1", {}, "Nothing to practise here"),
+      h("h1", {}, "Nothing to practice here"),
       h("p", {}, `There are no questions for “${MODES[mode]?.label ?? mode}” right now.`),
       h("a", { href: `#${back}`, role: "button" }, "Back"),
     );

@@ -9,7 +9,7 @@ export async function render(main, { repo, navigate }) {
 
   if (!libs.length) {
     mount(main,
-      h("h1", {}, "¡Hola! Let's get you practising"),
+      h("h1", {}, "¡Hola! Let's get you practicing"),
       h("aside", {},
         h("h2", {}, "No libraries yet"),
         h("p", {}, "A library is a set of exercises. Your teacher generates one with the AI prompt, and you paste the JSON in here."),
@@ -42,8 +42,8 @@ export async function render(main, { repo, navigate }) {
       h("h2", {}, totals.due ? `${plural(totals.due, "question")} due` : "You're all caught up"),
       h("p", {}, totals.due
         ? `Plus ${totals.fresh} new across ${plural(libs.length, "library", "libraries")}.`
-        : totals.fresh ? `${totals.fresh} new questions are waiting.` : "Practise anything to keep it fresh."),
-      h("menu", {}, h("li", {}, h("button", { type: "button", "data-variant": "accent", onclick: () => navigate("practice-all", { mode: "smart" }) }, "Practise everything"))),
+        : totals.fresh ? `${totals.fresh} new questions are waiting.` : "Practice anything to keep it fresh."),
+      h("menu", {}, h("li", {}, h("button", { type: "button", "data-variant": "accent", onclick: () => navigate("practice-all", { mode: "smart" }) }, "Practice everything"))),
     ),
     h("hr"),
     h("ul", { role: "list", "data-grid": true }, cards.map(({ lib, s }) =>

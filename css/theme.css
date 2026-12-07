@@ -6,7 +6,7 @@
 
    VOICE   Friendly study companion. Calm surfaces, one confident blue.
    IDEA    Hand-painted Spanish tiles: cobalt on white, saffron highlights.
-   COLOUR  Cobalt (dominant) · Saffron (accent) · Coral / Olive (feedback)
+  COLOR   Cobalt (dominant) · Saffron (accent) · Coral / Olive (feedback)
    TYPE    Young Serif for headings · Figtree for everything else
    ========================================================================== */
 
@@ -96,6 +96,6 @@
   --band-ink: #ffffff;
 }
 
-/* Honour an explicit theme set by a host page or a future settings toggle */
+/* Honor an explicit theme set by a host page or a future settings toggle */
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"]  { color-scheme: dark; }

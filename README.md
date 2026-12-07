@@ -1,6 +1,6 @@
 # ¡Practica! Spanish practice
 
-A mobile-first Spanish study app. Your teacher's AI produces question libraries as JSON; you import them and practise with spaced repetition. Plain HTML/CSS/ES modules with no build step. Serve the folder with any static server (`npx serve .` or `python3 -m http.server`).
+A mobile-first Spanish study app. Your teacher's AI produces question libraries as JSON; you import them and practice with spaced repetition. Plain HTML/CSS/ES modules with no build step. Serve the folder with any static server (`npx serve .` or `python3 -m http.server`).
 
 ## Architecture
 

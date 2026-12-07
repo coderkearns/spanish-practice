@@ -7,7 +7,7 @@ export function buildPrompt(focus = "") {
   const typeDocs = types.map((t, i) =>
     `${i + 1}. "${t.type}": ${t.label}\n   ${t.describe}\n   Example:\n   ${JSON.stringify(t.example)}`).join("\n\n");
 
-  return `You are helping a Spanish teacher write practice exercises for a student's study app. The teacher will describe what to practise (topic, level, vocabulary, number of questions). Turn that into ONE JSON object in exactly the format below.
+  return `You are helping a Spanish teacher write practice exercises for a student's study app. The teacher will describe what to practice (topic, level, vocabulary, number of questions). Turn that into ONE JSON object in exactly the format below.
 
 OUTPUT RULES
 - Reply with only the JSON inside a single \`\`\`json code block. No other text.
@@ -20,7 +20,7 @@ OUTPUT RULES
 FORMAT
 {
   "title": "Short descriptive title",
-  "description": "One sentence about what this set practises",
+  "description": "One sentence about what this set practices",
   "level": "A1 | A2 | B1 | B2 | C1",
   "tags": ["grammar topic", "vocab theme"],
   "questions": [ ...question objects... ]
@@ -45,9 +45,9 @@ export async function render(main) {
 
   mount(main,
     h("h1", {}, "Prompt for your teacher"),
-    h("p", {}, "Send this to your teacher. They paste it into their AI, add what they want you to practise, and send back the JSON. Then paste it on the ",
+    h("p", {}, "Send this to your teacher. They paste it into their AI, add what they want you to practice, and send back the JSON. Then paste it on the ",
       h("a", { href: "#import" }, "Add"), " page."),
-    h("label", { for: "focus" }, "What to practise (optional)"),
+    h("label", { for: "focus" }, "What to practice (optional)"),
     focus,
     h("menu", {}, h("li", {}, copyButton(() => code.textContent, "Copy prompt"))),
     h("article", {}, h("pre", {}, code)),

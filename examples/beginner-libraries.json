@@ -87,7 +87,7 @@
   },
   {
     "title": "Básico 2: El y la (género)",
-    "description": "Every Spanish noun is masculine or feminine. Practise el/la, un/una and plurals.",
+    "description": "Every Spanish noun is masculine or feminine. Practice el/la, un/una and plurals.",
     "level": "A1",
     "tags": ["grammar", "articles", "gender"],
     "questions": [
@@ -176,9 +176,9 @@
   },
   {
     "title": "Básico 3: Números y colores",
-    "description": "Numbers 1–10 and basic colours, plus where adjectives go.",
+    "description": "Numbers 1–10 and basic colors, plus where adjectives go.",
     "level": "A1",
-    "tags": ["vocab", "numbers", "colours"],
+    "tags": ["vocab", "numbers", "colors"],
     "questions": [
       {
         "type": "matching",
@@ -193,7 +193,7 @@
       },
       {
         "type": "matching",
-        "prompt": "Match the colours.",
+        "prompt": "Match the colors.",
         "pairs": [
           ["rojo", "red"],
           ["azul", "blue"],
@@ -224,7 +224,7 @@
         "prompt": "«A red car» in Spanish is…",
         "choices": ["un coche rojo", "un rojo coche", "una coche roja", "un coche roja"],
         "answer": "un coche rojo",
-        "explanation": "Colours usually go after the noun and match its gender: un coche rojo, una casa roja."
+        "explanation": "Colors usually go after the noun and match its gender: un coche rojo, una casa roja."
       },
       {
         "type": "fill_blank",
@@ -234,7 +234,7 @@
       },
       {
         "type": "fill_blank",
-        "prompt": "Match the colour to the noun.",
+        "prompt": "Match the color to the noun.",
         "sentence": "la camisa ___ (white)",
         "answers": ["blanca"],
         "hint": "camisa is feminine, so blanco changes its ending.",
@@ -244,7 +244,7 @@
         "type": "true_false",
         "statement": "«Azul» changes to «azula» with feminine nouns.",
         "answer": false,
-        "explanation": "Colours that don't end in -o stay the same: el coche azul, la casa azul."
+        "explanation": "Colors that don't end in -o stay the same: el coche azul, la casa azul."
       },
       {
         "type": "translate",

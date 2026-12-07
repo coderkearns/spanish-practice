@@ -35,7 +35,7 @@ export async function render(main, { repo, params, navigate }) {
     ),
 
     h("section", { "aria-labelledby": "practice-h" },
-      h("h2", { id: "practice-h" }, "Practise"),
+      h("h2", { id: "practice-h" }, "Practice"),
       h("menu", {}, Object.entries(MODES).map(([mode, m], i) =>
         h("li", {}, h("button", {
           type: "button",
