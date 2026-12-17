@@ -72,6 +72,7 @@ export function parseLibraries(text, { fallbackTitle = "Untitled library" } = {}
           hint: q.hint ? String(q.hint) : undefined,
           explanation: q.explanation ? String(q.explanation) : undefined,
           tags: Array.isArray(q.tags) ? q.tags.map(String) : undefined,
+          instructionId: q.instructionId ? slugify(q.instructionId) : undefined,
         };
         let id = q.id ? slugify(q.id) : hash(type + JSON.stringify(body));
         if (seen.has(id)) id = `${id}-${i}`;
@@ -95,6 +96,11 @@ export function parseLibraries(text, { fallbackTitle = "Untitled library" } = {}
       description: lib.description ? String(lib.description) : "",
       level: lib.level ? String(lib.level) : "",
       tags: Array.isArray(lib.tags) ? lib.tags.map(String) : [],
+      instructions: (Array.isArray(lib.instructions) ? lib.instructions : []).map((page, i) => ({
+        id: slugify(page.id || `instruction-${i + 1}`),
+        title: String(page.title || `Instruction ${i + 1}`),
+        content: String(page.content || ""),
+      })),
       questions,
     });
   });

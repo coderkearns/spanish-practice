@@ -71,7 +71,9 @@ export async function render(main, { repo, params, state, navigate, config }) {
       nextRow.scrollIntoView({ block: "nearest", behavior: "smooth" });
     };
 
+    const instruction = libs.find((lib) => lib.id === q.libraryId)?.instructions?.find((page) => page.id === q.instructionId);
     const article = h("article", { "data-question": q.type },
+      instruction ? h("a", { href: `#instruction-${q.libraryId}/${instruction.id}`, "aria-label": `Help: ${instruction.title}`, "data-help": true }, "?") : null,
       h("small", {}, [type.label, allMode ? ` · ${q.libraryTitle}` : ""]),
       type.render(q, { submit, settings: { strictAccents: config.practice.strictAccents } }),
       q.hint ? h("details", {}, h("summary", {}, "Hint"), h("p", {}, q.hint)) : null,

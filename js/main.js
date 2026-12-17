@@ -5,6 +5,7 @@ import { createRepo } from "./data/repo.js";
 import { createRouter } from "./router.js";
 import * as home from "./views/home.js";
 import * as library from "./views/library.js";
+import * as instruction from "./views/instruction.js";
 import * as practice from "./views/practice.js";
 import * as importView from "./views/import.js";
 import * as prompt from "./views/prompt.js";
@@ -22,6 +23,7 @@ const router = createRouter({
     ["prompt", prompt.render],
     ["data", data.render],
     ["library-", library.render],
+    ["instruction-", instruction.render],
     ["practice-", practice.render],
   ],
 });

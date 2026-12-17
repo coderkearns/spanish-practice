@@ -49,8 +49,11 @@ Create `js/questions/my-type.js` exporting `{ type, aliases, label, describe, ex
   "description": "…",
   "level": "A2",
   "tags": ["grammar"],
+  "instructions": [
+    { "id": "preterite", "title": "The preterite", "content": "Use the preterite for completed past actions." }
+  ],
   "questions": [
-    { "type": "multiple_choice", "prompt": "…", "choices": ["…"], "answer": "…" },
+    { "type": "multiple_choice", "prompt": "…", "choices": ["…"], "answer": "…", "instructionId": "preterite" },
     { "type": "fill_blank", "sentence": "Ayer yo ___ (ir).", "answers": ["fui"] },
     { "type": "flashcard", "front": "…", "back": "…" },
     { "type": "translate", "prompt": "…", "answers": ["…"], "direction": "en-es" },
@@ -61,4 +64,4 @@ Create `js/questions/my-type.js` exporting `{ type, aliases, label, describe, ex
 }
 ```
 
-Any question can also include `hint`, `explanation`, `tags` and `id`. Without an `id`, questions get a content hash, so re-importing an updated library keeps progress on unchanged questions.
+Any question can also include `hint`, `explanation`, `tags`, `id` and an optional `instructionId` referencing a page in `instructions`. Instruction pages stay separate from questions and appear on the library page. Without an `id`, questions get a content hash, so re-importing an updated library keeps progress on unchanged questions.

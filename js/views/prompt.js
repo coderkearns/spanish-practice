@@ -14,6 +14,8 @@ OUTPUT RULES
 - Use correct Spanish spelling, accents and punctuation (á é í ó ú ñ ü ¿ ¡).
 - Mix question types unless the teacher asks for specific ones. Default to 15 questions if no number is given.
 - Any question may include "hint" (shown on request) and "explanation" (shown after answering; 1–2 sentences in English, explaining the grammar).
+- Include "instructions" as an optional array of separate help pages: each has a unique short "id", "title", and "content" in English. Keep full explanations here instead of repeating them in questions.
+- A question may include "instructionId" with the id of a relevant page. Only use ids present in "instructions".
 - For typed answers ("fill_blank", "translate", "word_order" alternatives), list every reasonable correct variant, because answers are matched exactly (ignoring case, punctuation and, leniently, accents).
 - Keep sentences natural and at the requested level. Don't reuse the examples below.
 
@@ -23,6 +25,9 @@ FORMAT
   "description": "One sentence about what this set practices",
   "level": "A1 | A2 | B1 | B2 | C1",
   "tags": ["grammar topic", "vocab theme"],
+  "instructions": [
+    { "id": "preterite", "title": "The preterite", "content": "Use the preterite for completed past actions.\\n\\nRegular -ar verbs use endings -é, -aste, -ó, -amos, -aron." }
+  ],
   "questions": [ ...question objects... ]
 }
 

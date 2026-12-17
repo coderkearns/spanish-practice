@@ -14,7 +14,7 @@ export async function render(main, { repo, params, navigate }) {
   const progress = await repo.progress.forLibrary(lib.id);
   const s = summarize(lib.questions, progress);
   const counts = { smart: s.total, all: s.total, missed: s.missed, new: s.new };
-  const json = JSON.stringify({ title: lib.title, description: lib.description, level: lib.level, tags: lib.tags, questions: lib.questions }, null, 2);
+  const json = JSON.stringify({ title: lib.title, description: lib.description, level: lib.level, tags: lib.tags, instructions: lib.instructions ?? [], questions: lib.questions }, null, 2);
 
   mount(main,
     h("p", {}, h("a", { href: "#home" }, "← Libraries")),
@@ -46,6 +46,12 @@ export async function render(main, { repo, params, navigate }) {
         }, mode === "smart" || mode === "all" ? m.label : `${m.label} (${counts[mode]})`)),
       )),
     ),
+
+    lib.instructions?.length ? h("section", { "aria-labelledby": "instructions-h" },
+      h("h2", { id: "instructions-h" }, "Instructions"),
+      h("ul", {}, lib.instructions.map((page) =>
+        h("li", {}, h("a", { href: `#instruction-${lib.id}/${page.id}` }, page.title)))),
+    ) : null,
 
     h("details", {},
       h("summary", {}, `Questions (${lib.questions.length})`),
