@@ -13,10 +13,15 @@
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/app.css">
   <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/update.js"></script>
 </head>
 <body>
   <header>
     <a href="#home">¡Practica!</a>
+    <div data-update>
+      <button type="button" data-update-check>Check for updates</button>
+      <small aria-live="polite" data-update-status></small>
+    </div>
   </header>
 
   <nav aria-label="Main">
