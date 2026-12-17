@@ -5,6 +5,13 @@ export async function render(main, { repo, config, navigate }) {
   const backup = await repo.exportAll();
   const text = JSON.stringify(backup);
   const restoreField = h("textarea", { id: "restore", spellcheck: "false", placeholder: '{ "app": "practica", … }' });
+  const backupFile = h("input", {
+    id: "backup-file", type: "file", accept: ".json,application/json",
+    onchange: async () => {
+      const file = backupFile.files[0];
+      if (file) restoreField.value = await file.text();
+    },
+  });
   const where = config.storage === "supabase" ? "your Supabase account" : "this browser only";
 
   mount(main,
@@ -28,7 +35,9 @@ export async function render(main, { repo, config, navigate }) {
 
     h("h2", {}, "Restore"),
     h("p", {}, "Paste a backup. Libraries and progress are merged into what's here."),
-    h("label", { for: "restore", hidden: true }, "Backup JSON"),
+    h("label", { for: "backup-file" }, "Choose backup JSON file"),
+    backupFile,
+    h("label", { for: "restore" }, "Or paste backup JSON"),
     restoreField,
     h("menu", {}, h("li", {}, h("button", { type: "button", "data-variant": "secondary", onclick: async () => {
       try {
